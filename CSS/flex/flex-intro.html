@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex-Intro</title>
+
+    <!-- 
+        flex = flexible = مرن 
+        flex-direction = اتجاه العناصر
+            row = صفوف افقية
+            column = اعمدة عمودية
+            row-reverse = صفوف افقية معكوسة
+            column-reverse = اعمدة عمودية معكوسة
+
+        align-items = محاذاة العناصر
+            flex-start = بداية الصندوق
+            flex-end = نهاية الصندوق
+            center = منتصف الصندوق
+            stretch = تمدد العناصر لتملأ الصندوق
+            baseline = محاذاة العناصر على خط افتراضي
+
+        justify-content = توزيع العناصر
+            flex-start = بداية الصندوق
+            flex-end = نهاية الصندوق
+            center = منتصف الصندوق
+            space-between = توزيع العناصر على كامل الصندوق مع ترك مسافة بين كل عنصر
+            space-around = توزيع العناصر على كامل الصندوق مع ترك مسافة حول كل عنصر
+            space-evenly = توزيع العناصر على كامل الصندوق مع ترك مسافة متساوية بين كل عنصر
+
+            space=مسافة أو فراغ
+            around = حول
+            evenly = متساوي
+            between = بين
+            start = بداية
+            end = نهاية
+            center = منتصف
+
+            flex-wrap = التفاف العناصر
+                nowrap = عدم التفاف العناصر
+                wrap = التفاف العناصر
+                wrap-reverse = التفاف العناصر معكوسة
+
+-->
+
+
+    <style>
+        .container {
+            display: flex;
+            border: 5px solid black;
+            background-color: lightblue;
+        }
+
+        .card {
+            text-align: center;
+            border: 2px solid black;
+            /* height: 100px; */
+            width: 100px;
+            /* padding: 5px; */
+
+        }
+
+        .jalal {
+            background-color: red;
+        }
+
+        .rayan {
+            background-color: green;
+        }
+
+        .jawad {
+            background-color: blue;
+        }
+
+        .zain {
+            background-color: yellow;
+        }
+
+        .malek {
+            background-color: purple;
+        }
+
+
+        .jawad,
+        .rayan,
+        .zain {
+            font-style: italic;
+        }
+
+        .jalal,
+        .malek {
+            text-decoration: underline;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="card jalal">
+            <p>Jalal</p>
+            <p>Jalal</p>
+            <p>Jalal</p>
+        </div>
+        <div class="card rayan">
+            <p>Rayan</p>
+            <p>Rayan</p>
+            <p>Rayan</p>
+            <p>Rayan</p>
+            <p>Rayan</p>
+            <p>Rayan</p>
+        </div>
+        <div class="card jawad">
+            <p>Jawad</p>
+            <p>Jawad</p>
+            <p>Jawad</p>
+        </div>
+        <div class="card zain">
+            <p>Zain</p>
+            <p>Zain</p>
+            <p>Zain</p>
+            <p>Zain</p>
+            <p>Zain</p>
+            <p>Zain</p>
+            <p>Zain</p>
+            <p>Zain</p>
+            <p>Zain</p>
+
+        </div>
+        <div class="card malek">
+            <p>Malek</p>
+            <p>Malek</p>
+            <p>Malek</p>
+            <p>Malek</p>
+            <p>Malek</p>
+            <p>Malek</p>
+            <p>Malek</p>
+            <p>Malek</p>
+            <p>Malek</p>
+        </div>
+    </div>
+
+    <h1>الصنودق المرن ينظم العناصر بداخله</h1>
+</body>
+
+</html>

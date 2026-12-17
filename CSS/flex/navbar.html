@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Bar</title>
+    <!-- structure => بنية -->
+    <style>
+
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .navbar {
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+            
+            
+            position: fixed;
+            padding: 15px 30px;
+            width: 100%;
+
+
+            /* 
+                width = 100% 
+                padding (left, right) = 30px + 30px 
+
+                total_width = 100% + 60px  --> عم يطلع برا الشاشة 
+            
+
+                after box-sizing: borderbox 
+
+                total_width = 100% + 0  ==> داخل الشاشة 
+            */
+
+        }
+
+        .navbar .logo img {
+            width: 154px;
+            height: 32px;
+        }
+
+        .navbar .links a {
+            color: white;
+            font-size: 20px;
+            text-decoration: none;
+        }
+
+        .navbar .links a:hover {
+            /* text-decoration: underline;
+            text-underline-offset: 5px; */
+            color: gray;
+        }
+
+        .navbar .links {
+            display: flex;
+            gap: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+
+    </header>
+
+
+
+    <div class="navbar">
+        <div class="logo">
+            <img src="Gemini_Generated_Image_pmo98npmo98npmo9.png" alt="">
+            <!-- <img src="https://mouaiad.com/assets/logo-white.svg" alt="logo"> -->
+        </div>
+        <div class="links">
+            <a href="#">Who we are</a>
+            <a href="#">What we do</a>
+            <a href="#">Join us</a>
+            <a href="#">Our Community</a>
+            <a href="#">Get in Touch</a>
+        </div>
+    </div>
+    <main> 
+        <p>HI THERE 1</p>
+        <p>HI THERE 2</p>
+        <p>HI THERE 3</p>
+        <p>HI THERE 4</p>
+        <p>HI THERE 5</p>
+        <p>HI THERE 6</p>
+        <p>HI THERE 7</p>
+
+    </main>
+
+
+    <!-- <a href="https://www.google.com">GO TO GOGOLE</a> -->
+    <!-- <img src="../../images/company-of-heroes.webp" alt=""> -->
+</body>
+
+</html>

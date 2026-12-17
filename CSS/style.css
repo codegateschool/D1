@@ -1,0 +1,19 @@
+/* Add CSS Code */
+/* 
+1- اسم المحدد
+2- فتح أقواس {}
+3- Property: value (قيمة:صفة)
+*/
+
+ul {
+    text-decoration: underline solid;
+    font-style: italic;
+    text-align: center;
+
+}
+
+.jalal {
+    background-color: red;
+    color:blueviolet;
+    font-family: cursive;
+}

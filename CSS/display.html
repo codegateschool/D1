@@ -1,0 +1,111 @@
+<!-- 
+
+display: block 
+    display: طريقة العرض 
+    block = كتلة 
+                كل عنصر على سطر جديد
+                عرض العنصر كامل الصفحة -- width = 100%
+                يمكن التعديل على عرض العنصر 
+                يعتبر صندوق 
+
+display: inline 
+    inline = سطري 
+                العناصر على نفس السطر
+                عرض العنصر هو من عرض المحتوى
+                لا يحافظ على خواص الصندوق
+
+inline + block ===>> inline-block
+
+display: inline+block 
+    inlineblock = كتل سطرية 
+
+
+
+display: none 
+تخفي العنصر من المتصفح
+
+display: flex
+
+
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    h1 {
+        background-color: red;
+        display: none;
+        margin-bottom: 256px;
+        margin-right: 31px;
+        margin-top: 100px;
+        border: 2px solid black;
+        padding: 5px;
+        height: 100px;
+        width: 500px;
+
+    }
+
+    .first, .second, .third {
+        display: inline; 
+        font-size: 40px;
+    }
+    .first {
+        background-color: red;
+    }
+    .second {
+        background-color: blue;
+    }
+    .third {
+        background-color: yellow;
+    }
+
+    
+</style>    
+</head>
+<body>
+    <h1 style="background-color: red;">Helllloooo </h1>
+    <br>
+    <h1 style="background-color: blue;">World !!!!!!</h1>
+    <h2 style="background-color: blueviolet;">Hello Jalal</h2>
+    
+
+
+    <a href="qaadas">go to google</a>
+    <strong>THIS IS STRONG TEXT</strong>
+    <em>this is italict text</em>
+    <img src="../images/hell.jpg" width="50px" height="50px">
+
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <p class="first">how</p>
+    <p class="second">are</p>
+    <p class="third">you</p>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <p> <span class="first">How</span><span class="second">Are</span><span class="third">You</span></p>
+    
+</body>
+</html>
+
+
+

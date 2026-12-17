@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin-top: 1px;
+        }
+
+        .item {
+            border: 1px solid black;
+        }
+
+        .rayan {
+            background-color: red;
+        }
+
+        .jalal {
+            background-color: blue;
+        }
+
+        .zain {
+            background-color: yellow;
+        }
+
+        .jawad {
+            background-color: green;
+        }
+
+        .malek {
+            background-color: darkblue;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            /* مسؤول عن عدد الأعمدة وعن عرض الأعمدة بالترتيب */
+
+            /* 
+                fr = fraction = قسمة 
+                1fr 2fr 4fr => total fraction 1+2+4=7fr 
+                1st column: 1/7 fr 
+                2nd column: 2/7 fr
+                3rd column: 4/7 fr
+            */
+
+            grid-template-rows: 50px 50px;
+            /* يتحكم بارتفاع الأسطر بالترتيب */
+            gap: 20px;
+            /* row-gap: 20px;
+            column-gap: 20px; */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="item rayan">
+            Rayan
+        </div>
+        <div class="item jalal">
+            Jalal
+        </div>
+        <div class="item zain">
+            Zain
+        </div>
+        <div class="item jawad">
+            Jawad
+        </div>
+        <div class="item malek">
+            Malek
+        </div>
+        <div class="item malek">
+            Malek
+        </div>
+        <div class="item malek">
+            Malek
+        </div>
+        <div class="item malek" style="background-color: aqua;">
+            <p>hello</p>
+            <p>world</p>
+        </div>
+        <div class="item malek" style="background-color: brown;">
+            <p>hello</p>
+            <p>world</p>
+            <p>hello</p>
+        </div>
+
+    </div>
+</body>
+
+</html>
+
+
+<!-- 
+    display: 
+          inline 
+          block 
+          inline-block
+          
+            flex 
+            grid  = شبكة منتظمة 
+                        أعمدة وأسطر 
+            columns = أعمدة 
+            rows = أسطر ٍ
+            template = قالب 
+            grid-template-columns = أعمدة قالب الشبكة 
+        
+                     
+!-->

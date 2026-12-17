@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            /* areas = مساحات أو مناطق */
+            display: grid;
+            grid-template-columns: 100px 4fr ;
+            grid-template-rows: 50px 200px 50px;
+            grid-template-areas:
+            "header header"
+            "side1 main"
+            "footer footer"
+            ;
+
+            /* column-gap: 100px; */
+        }
+
+
+        header {
+            grid-area: header;
+            background-color: darkred;
+        }
+        main {
+            grid-area: main;
+            background-color: green;
+        }
+        aside {
+            grid-area: side1;
+            background-color: yellow;
+        }
+        footer {
+            grid-area: footer;  
+            background-color: darkblue;
+        }
+        .ads {
+            background-color: orangered;
+        }
+    </style>
+
+</head>
+<body>
+    <!-- وسوم إستدلالية -->
+    <header>  الشريط العُلْوي </header>
+
+    <main>  المحتوى الرئيسي  </main>
+
+    <aside>  الشريط الجانبي  </aside>
+    <div class="ads">
+        أعلاناااات
+    </div>
+
+    <footer>  الشريط السفلي </footer>
+
+</body>
+</html>
